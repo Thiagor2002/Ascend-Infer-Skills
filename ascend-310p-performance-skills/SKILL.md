@@ -1,5 +1,5 @@
 ---
-name: ascend-310p-performance
+name: ascend-310p-performance-skills
 description: >-
   看护 Ascend 310P 上 vLLM-Ascend 的推理性能，并修复明显拖慢性能的代码问题。对照无 Triton、FRACTAL_NZ、paged attention 与 event-id 等硬件约束。面向 Qwen3/3.5/3.8 与 Gemma。在讨论 310P 性能回退、TTFT、TPOT、图模式、MTP 或热路径上的同步、拷贝、格式时使用。不用于设计新优化，不用于纯精度定位，不把 profiler 当作默认入口。
 ---
